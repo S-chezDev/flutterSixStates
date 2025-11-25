@@ -1,0 +1,28 @@
+^C:\USERS\USER\ONEDRIVE\DESKTOP\FLUTTER_APPLICATION_3\BUILD\WINDOWS\X64\CMAKEFILES\7080AFECE9E957518C3B15F7C834CB3D\FLUTTER_WINDOWS.DLL.RULE
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E env FLUTTER_ROOT=C:\Users\User\flutter PROJECT_DIR=C:\Users\User\OneDrive\Desktop\flutter_application_3 FLUTTER_ROOT=C:\Users\User\flutter FLUTTER_EPHEMERAL_DIR=C:\Users\User\OneDrive\Desktop\flutter_application_3\windows\flutter\ephemeral PROJECT_DIR=C:\Users\User\OneDrive\Desktop\flutter_application_3 FLUTTER_TARGET=C:\Users\User\OneDrive\Desktop\flutter_application_3\lib\main.dart DART_DEFINES=RkxVVFRFUl9WRVJTSU9OPTMuMzUuNw==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049YWRjOTAxMDYyNQ==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049MDM1MzE2NTY1YQ==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My45LjI= DART_OBFUSCATION=false TRACK_WIDGET_CREATION=true TREE_SHAKE_ICONS=false PACKAGE_CONFIG=C:\Users\User\OneDrive\Desktop\flutter_application_3\.dart_tool\package_config.json C:/Users/User/flutter/packages/flutter_tools/bin/tool_backend.bat windows-x64 Debug
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\USER\ONEDRIVE\DESKTOP\FLUTTER_APPLICATION_3\BUILD\WINDOWS\X64\CMAKEFILES\AF05689C7EA031805B80789BEB585C88\FLUTTER_ASSEMBLE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\USER\ONEDRIVE\DESKTOP\FLUTTER_APPLICATION_3\WINDOWS\FLUTTER\CMAKELISTS.TXT
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/User/OneDrive/Desktop/flutter_application_3/windows -BC:/Users/User/OneDrive/Desktop/flutter_application_3/build/windows/x64 --check-stamp-file C:/Users/User/OneDrive/Desktop/flutter_application_3/build/windows/x64/flutter/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
